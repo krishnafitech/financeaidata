@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+__pycache__/
+financeaidata_outputs/
+.DS_Store
