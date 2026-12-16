@@ -27,7 +27,6 @@ All datasets are synthetic. Names, cost centers, accounts and amounts are invent
 - **journal_review_v1.csv**: 3,000 journal lines for one quarter. Journal_ID, Posted_Date, Account, Amount, Source, Created_By, Approved_By, Memo, Label. 40 lines labelled with one of six risk kinds, the rest Normal.
 - **forecast_ranges_v1.csv**: 200 accounts x 60 months. Account, Kind, Month, Amount. Four kinds: Steady, Seasonal, Trend with shocks, Lumpy. Months 48 to 59 are the test year.
 - **personnel_drift_hr_snapshots_v1.csv**: month-end HR snapshots for 12 months of a 600-person company. Worker_ID, Salary, FTE, Cost_Center, Active, Month.
-
 - **coa_mapping_v1.csv**: 600 legacy account names with Legacy_Code, Legacy_Name, Account_Type and the correct Target_Account in a 120-account chart. Names carry abbreviations, typos, codes and location suffixes.
 - **recon_breaks_v1.csv**: 320 break lines between a mapped source and a loaded plan over three months: Period, Plan_Account, Cost_Center, Expected, Loaded, Diff, Cause, Entity. Seven causes.
 - **duplicate_invoices_v1.csv**: 5,060 supplier invoices with 60 planted duplicates of six kinds (Duplicate_Of and Kind columns) and 40 suppliers that bill the same amount every month.
