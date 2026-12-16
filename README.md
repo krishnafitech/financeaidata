@@ -27,6 +27,10 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
+## Research series
+
+Benchmarks and labelled datasets, one study a week: budget error detection, journal review ranking, forecast ranges, personnel plan drift and more. See [research/](research/README.md).
+
 ## Labs
 
 ### Workday Adaptive Planning
