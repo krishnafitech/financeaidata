@@ -2,7 +2,7 @@
 
 Hands-on machine learning and data notebooks for finance systems. Each lab takes one real problem from ERP, EPM or FP&A work, builds test data, applies a simple method, and compares it with how the work is usually done.
 
-By Krishna Singh, Solution Architect in ERP, EPM and FP&A. Written up at [financeaidata.com](https://financeaidata.com/).
+By Krishna Singh, Solution Architect in ERP, EPM and FP&A.
 
 ![Finance AI Lab summary](images/00_summary.png)
 
@@ -117,13 +117,6 @@ Workday Adaptive Planning, Workday Financials, Workday HCM to Adaptive personnel
 - All data is synthetic. It is not real client data or real company data.
 - The Indian market notebooks are for learning only. They are not investment advice or stock tips. I am not registered with SEBI.
 - Vendor product names belong to their owners. This repo is not affiliated with Workday, OneStream or Oracle.
-
-## Connect
-
-- Blog: [financeaidata.com](https://financeaidata.com/)
-- LinkedIn: [krishnafintech](https://www.linkedin.com/in/krishnafintech)
-- Newsletter: [FinanceAIData on LinkedIn](https://www.linkedin.com/newsletters/financeaidata-7109369746189422592/)
-- YouTube: [@FinanceAIData](https://www.youtube.com/@FinanceAIData)
 
 If a lab helps you, a star on the repo helps others find it.
 
