@@ -20,12 +20,16 @@ Write-ups: [financeaidata.com](https://financeaidata.com/)
 | R10 | [Forecast error by horizon: how far ahead is a rolling forecast useful?](R10_forecast_error_by_horizon.ipynb) | [forecast_horizon_v1.csv](datasets/forecast_horizon_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R10_forecast_error_by_horizon.ipynb) |
 | R11 | [Personnel cost: driver-based forecast against a statistical one](R11_driver_based_vs_statistical_personnel_forecast.ipynb) | [personnel_forecast_companies_v1.csv](datasets/personnel_forecast_companies_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R11_driver_based_vs_statistical_personnel_forecast.ipynb) |
 | R12 | [Answering questions from planning model documentation: four retrieval methods](R12_planning_model_question_answering_benchmark.ipynb) | [planning_model_qa_v1.csv](datasets/planning_model_qa_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R12_planning_model_question_answering_benchmark.ipynb) |
+| R13 | [Building a clean NIFTY 50 daily dataset from one-minute candles](R13_clean_nifty50_daily_dataset.ipynb) | [nifty50_daily_clean_v1.csv](datasets/nifty50_daily_clean_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R13_clean_nifty50_daily_dataset.ipynb) |
+| R14 | [Forecasting NIFTY 50 volatility: five methods on five years of real data](R14_nifty50_volatility_forecast_benchmark.ipynb) | [nifty50_volatility_forecasts_v1.csv](datasets/nifty50_volatility_forecasts_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R14_nifty50_volatility_forecast_benchmark.ipynb) |
+| R15 | [Trend following on NIFTY 50 after costs, including the 2026 STT change](R15_nifty50_trend_following_after_costs.ipynb) | [nifty50_trend_rules_results_v1.csv](datasets/nifty50_trend_rules_results_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R15_nifty50_trend_following_after_costs.ipynb) |
+| R16 | [Backtest leakage: five common mistakes on one NIFTY 50 rule](R16_backtest_leakage_on_nifty50.ipynb) | [nifty50_backtest_leakage_results_v1.csv](datasets/nifty50_backtest_leakage_results_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R16_backtest_leakage_on_nifty50.ipynb) |
 
 More studies are added every week.
 
 ## Datasets
 
-All datasets are synthetic. Names, cost centers, accounts and amounts are invented. Each notebook rebuilds its dataset from a fixed seed, so the CSV here and the one the notebook writes are the same.
+Datasets for R01 to R12 are synthetic: names, cost centers, accounts and amounts are invented. R13 to R16 use real NIFTY 50 one-minute index candles from [technovusin/nifty50-historical-data](https://github.com/technovusin/nifty50-historical-data) (MIT licence), pinned to commit 396fc93; the files here are derived from it. Each notebook rebuilds its dataset from a fixed seed, so the CSV here and the one the notebook writes are the same.
 
 - **budget_errors_v1.csv**: 5,760 rows. Cost_Center, Account, Period, Prior, Budget, Label. 480 budget lines: 340 clean, 80 with one planted typing error (extra zero, missing zero, sign flipped, year in one month), 60 with a legitimate change (new project, cost cut, new account with no prior year, mid-year start). The label is the same on every month of a line.
 - **journal_review_v1.csv**: 3,000 journal lines for one quarter. Journal_ID, Posted_Date, Account, Amount, Source, Created_By, Approved_By, Memo, Label. 40 lines labelled with one of six risk kinds, the rest Normal.
@@ -39,7 +43,10 @@ All datasets are synthetic. Names, cost centers, accounts and amounts are invent
 - **forecast_horizon_v1.csv**: 120 accounts x 72 months in four kinds, each with a slow level drift: Account, Kind, Month, Amount.
 - **personnel_forecast_companies_v1.csv**: 80 simulated companies with headcount, planned hires, attrition, start delay, fill rate and the actual test-year personnel cost.
 - **planning_model_docs_v1.csv** and **planning_model_qa_v1.csv**: 30 documentation sections of a fictional planning model, and 75 questions with the section that answers them (15 are not covered).
+- **nifty50_daily_clean_v1.csv**: 2,393 NIFTY 50 trading days from April 2017 to December 2026 built from one-minute candles: Open, High, Low, Close, Regular_candles, Flag, Realised_vol_annual_pct, Overnight_gap_pct.
+- **nifty50_volatility_forecasts_v1.csv**: daily realised variance, overnight gap and the HAR, GARCH and EWMA forecasts from R14.
+- **nifty50_trend_rules_results_v1.csv** and **nifty50_backtest_leakage_results_v1.csv**: result tables from R15 and R16.
 
 ## License
 
-MIT, same as the rest of this repository. If you use a dataset, a link back to this folder is enough.
+MIT, same as the rest of this repository. If you use a dataset, a link back to this folder is enough. The NIFTY 50 source data keeps its own MIT licence from its authors. Nothing here is investment advice.
