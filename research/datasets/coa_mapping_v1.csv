@@ -1,0 +1,601 @@
+Legacy_Code,Legacy_Name,Account_Type,Target_Account
+L100000,82449 CASH IN HAND,Asset,Cash in Hand
+L100001,SRCAP SALES,Revenue,Scrap Sales
+L100002,CUSTOMS DUTY,Cost of Sales,Customs Duty
+L100003,Elec - Pune,Operating Expense,Electricity
+L100004,Factory Overhead - Ho,Cost of Sales,Factory Overhead
+L100005,ADV FROM CUSTOEMRS,Liability,Advance from Customers
+L100006,39244 SECURITY CHARGES,Operating Expense,Security Charges
+L100007,RAW MAT COST,Cost of Sales,Raw Material Cost
+L100008,Plant & Machinery,Asset,Plant and Machinery
+L100009,Warranty Cost,Cost of Sales,Warranty Cost
+L100010,42025 Sales Promotion - Mumbai,Operating Expense,Sales Promotion
+L100011,27360 TRADE PYBL,Liability,Trade Payables
+L100012,Training Expense,Operating Expense,Training Expense
+L100013,RECRUITMENT COST,Operating Expense,Recruitment Cost
+L100014,INTANGIBLE ASSETS,Asset,Intangible Assets
+L100015,Offiec Rent,Operating Expense,Office Rent
+L100016,84767 DEPR - PUNE,Operating Expense,Depreciation
+L100017,SALARIES & WAGES,Operating Expense,Salaries and Wages
+L100018,GENERAL RESERVE - UNIT 2,Liability,General Reserve
+L100019,BUILDINGS,Asset,Buildings
+L100020,FREIGHT INWARD,Cost of Sales,Freight Inward
+L100021,Licence Sales,Revenue,Licence Revenue
+L100022,82347 COMPUETRS - HO,Asset,Computers
+L100023,ROYALTY EXP,Cost of Sales,Royalty Expense
+L100024,47506 FINISHED GOODS INVENTORY,Asset,Finished Goods Inventory
+L100025,Service Sales,Revenue,Service Revenue
+L100026,38450 WIP,Asset,Work in Progress
+L100027,Professional Revenue,Revenue,Consulting Revenue
+L100028,42798 TDS RECV,Asset,TDS Receivable
+L100029,SALES PROMOTION,Operating Expense,Sales Promotion
+L100030,Itn Pybl - Plant,Liability,Interest Payable
+L100031,TEL N INTERNET - PUNE,Operating Expense,Telephone and Internet
+L100032,24535 Amc Revenue - Plant,Revenue,Maintenance Revenue
+L100033,Hradware Mntc It,Operating Expense,IT Hardware Maintenance
+L100034,AND FUEL POWER - UNIT 2,Cost of Sales,Power and Fuel
+L100035,SALARY PAYABLE,Liability,Salary Payable
+L100036,Warranty Cost,Cost of Sales,Warranty Cost
+L100037,BUILDINGS,Asset,Buildings
+L100038,54902 IT HARDWARE MNTC,Operating Expense,IT Hardware Maintenance
+L100039,Housekeeping - Pune,Operating Expense,Housekeeping
+L100040,STAFF WEFLARE (OLD),Operating Expense,Staff Welfare
+L100041,93692 UNCLAIMED DIVIDEND,Liability,Unclaimed Dividend
+L100042,91855 Trade Debtorss,Asset,Trade Receivables
+L100043,TRVL FOREIGN,Operating Expense,Travel International
+L100044,38711 Houskeeeping,Operating Expense,Housekeeping
+L100045,19229 SECURITY DEPOSITS RECEIVED,Liability,Security Deposits Received
+L100046,29947 PRODUCTION CONSUMABLES,Cost of Sales,Production Consumables
+L100047,15876 AND FIXTURES FURNITURE,Asset,Furniture and Fixtures
+L100048,28721 Bonus,Operating Expense,Bonus
+L100049,85741 CURRENT LIABILITIES OTHER (OLD),Liability,Other Current Liabilities
+L100050,49641 FOREX LOSS - PUNE,Operating Expense,Foreign Exchange Loss
+L100051,Prvoision For Doubtful Debts - Plant,Operating Expense,Provision for Doubtful Debts
+L100052,ROYALTY EXPS,Cost of Sales,Royalty Expense
+L100053,RETAINED EARNINGS,Liability,Retained Earnings
+L100054,21212 Raw Mat Inventory - Mumbai,Asset,Raw Material Inventory
+L100055,Rental Inc - Ho,Revenue,Rental Income
+L100056,TRADE RECEIVABLES,Asset,Trade Receivables
+L100057,Elec - Unit 2,Operating Expense,Electricity
+L100058,N FUEL POWER - PLANT,Cost of Sales,Power and Fuel
+L100059,Office Rent,Operating Expense,Office Rent
+L100060,80019 QUALITY TESTING,Cost of Sales,Quality Testing
+L100061,BONUS,Operating Expense,Bonus
+L100062,SCRAP SALES - PLANT,Revenue,Scrap Sales
+L100063,CLOSING STOCK - MUMBAI,Cost of Sales,Closing Stock
+L100064,Intangible Assets,Asset,Intangible Assets
+L100065,68511 MEALS & ENTERTAINMENT - PUNE,Operating Expense,Meals and Entertainment
+L100066,25437 PF CONTRIBUTION,Operating Expense,Provident Fund Contribution
+L100067,65776 SUBCONTRACT CHGS,Cost of Sales,Subcontract Charges
+L100068,Raw Mat Inv,Asset,Raw Material Inventory
+L100069,Packingm Atl - Ho,Cost of Sales,Packing Material
+L100070,60849 DEFERRED REVENUE (OLD),Liability,Deferred Revenue
+L100071,35265 SUBCONTRACT CHG,Cost of Sales,Subcontract Charges
+L100072,57839 Amortisation,Operating Expense,Amortisation
+L100073,Opening Stock - Mumbai,Cost of Sales,Opening Stock
+L100074,13731 Printing N Stationery,Operating Expense,Printing and Stationery
+L100075,Freight Inward - Mumbai,Cost of Sales,Freight Inward
+L100076,HOUSEKEEPNIG (OLD),Operating Expense,Housekeeping
+L100077,General Reserve - Ho,Liability,General Reserve
+L100078,VEHICLE RUNNING - PLANT,Operating Expense,Vehicle Running
+L100079,Travel Overseas,Operating Expense,Travel International
+L100080,CPAITAL WIP,Asset,Capital Work in Progress
+L100081,GST OUTPUT LIABILITY,Liability,GST Output Liability
+L100082,25585 MEALS N ENTERTAINMENT,Operating Expense,Meals and Entertainment
+L100083,Product Rev,Revenue,Product Revenue
+L100084,TRAINING EXPENSE,Operating Expense,Training Expense
+L100085,SUBSCRIPTION SALES,Revenue,Subscription Revenue
+L100086,GAIN ON ASSET SALE,Revenue,Gain on Asset Sale
+L100087,BONUS,Operating Expense,Bonus
+L100088,11014 Bk Current A/C,Asset,Bank Current Account
+L100089,63972 Audit Efes,Operating Expense,Audit Fees
+L100090,90554 Legal Fees,Operating Expense,Legal Fees
+L100091,GENERAL RESERVE,Liability,General Reserve
+L100092,Training Expn - Unit 2,Operating Expense,Training Expense
+L100093,12740 TDS RECEIVABLE,Asset,TDS Receivable
+L100094,92750 STORES & SPARES - UNIT 2,Cost of Sales,Stores and Spares
+L100095,SCRAP SALES - PUNE,Revenue,Scrap Sales
+L100096,TRADE PAYABLES,Liability,Trade Payables
+L100097,Export Rev,Revenue,Export Revenue
+L100098,TARDE PYBL - MUMBAI,Liability,Trade Payables
+L100099,WIP - MUMBAI,Asset,Work in Progress
+L100100,BONUS,Operating Expense,Bonus
+L100101,SALARIES AND WGS,Operating Expense,Salaries and Wages
+L100102,VEHICELS (OLD),Asset,Vehicles
+L100103,59168 CLOSING STOCK - MUMBAI,Cost of Sales,Closing Stock
+L100104,Share Capital,Liability,Share Capital
+L100105,31680 Long Trem Loans,Liability,Long Term Loans
+L100106,25216 CARRIAGE OTUWARD,Cost of Sales,Carriage Outward
+L100107,GRAT,Operating Expense,Gratuity
+L100108,64134 GENERAL RESERVE,Liability,General Reserve
+L100109,33345 Grat,Operating Expense,Gratuity
+L100110,62689 Electricity,Operating Expense,Electricity
+L100111,74382 Vehicler Unning,Operating Expense,Vehicle Running
+L100112,PROFESSIONAL SALES,Revenue,Consulting Revenue
+L100113,MEMBERSHIP & SUBSS,Operating Expense,Membership and Subscriptions
+L100114,HOTEL AND LODGING - HO,Operating Expense,Hotel and Lodging
+L100115,PROVN FOR GRAT,Liability,Provision for Gratuity
+L100116,OFFICE RENT,Operating Expense,Office Rent
+L100117,Unclamied Dividend,Liability,Unclaimed Dividend
+L100118,54589 PRODUCT REV - HO,Revenue,Product Revenue
+L100119,Cash In Hn,Asset,Cash in Hand
+L100120,STAFF WELFARE,Operating Expense,Staff Welfare
+L100121,& Spares Stores,Cost of Sales,Stores and Spares
+L100122,SECURIT YCHARGES,Operating Expense,Security Charges
+L100123,41584 Recruitment Cost,Operating Expense,Recruitment Cost
+L100124,Raw Material Cost,Cost of Sales,Raw Material Cost
+L100125,92378 COMPUTRES - PUNE,Asset,Computers
+L100126,Bank Chgs,Operating Expense,Bank Charges
+L100127,PF CONTRIUBTION,Operating Expense,Provident Fund Contribution
+L100128,Int Incm,Revenue,Interest Income
+L100129,FOR GRATUITY PROV,Liability,Provision for Gratuity
+L100130,LONG TERM LOANS (OLD),Liability,Long Term Loans
+L100131,Factory Overhaed,Cost of Sales,Factory Overhead
+L100132,INT PAYABLE (OLD),Liability,Interest Payable
+L100133,92178 BANK CHARGES,Operating Expense,Bank Charges
+L100134,13241 Srevice Revenue (Old),Revenue,Service Revenue
+L100135,Retained Earnings,Liability,Retained Earnings
+L100136,Customs Duty - Plant,Cost of Sales,Customs Duty
+L100137,14789 Training Sales - Mumbai,Revenue,Training Revenue
+L100138,MISCELLANEOUS EXPS,Operating Expense,Miscellaneous Expense
+L100139,Miscellaneous Expn (Old),Operating Expense,Miscellaneous Expense
+L100140,LONG TERM LOANS (OLD),Liability,Long Term Loans
+L100141,64466 PRODUCTION CONSUMABLES,Cost of Sales,Production Consumables
+L100142,Security Charges,Operating Expense,Security Charges
+L100143,SUBS REVENUE - MUMBAI,Revenue,Subscription Revenue
+L100144,BAD DEBTS WO,Operating Expense,Bad Debts Written Off
+L100145,Electricity,Operating Expense,Electricity
+L100146,LONG TERM LOANS,Liability,Long Term Loans
+L100147,97708 Unclaimed Dividned (Old),Liability,Unclaimed Dividend
+L100148,31764 Sales Promotion,Operating Expense,Sales Promotion
+L100149,COMPUTERS,Asset,Computers
+L100150,Long Term Loans,Liability,Long Term Loans
+L100151,Grat,Operating Expense,Gratuity
+L100152,Service Sales,Revenue,Service Revenue
+L100153,16338 Packing Material - Ho,Cost of Sales,Packing Material
+L100154,INTEREST INCOME - PUNE,Revenue,Interest Income
+L100155,Housekeeping,Operating Expense,Housekeeping
+L100156,Deposit Received Security,Liability,Security Deposits Received
+L100157,FACTORYO VERHEAD,Cost of Sales,Factory Overhead
+L100158,57257 LONG TERM LOANS,Liability,Long Term Loans
+L100159,CASH IN HAND - UNIT 2,Asset,Cash in Hand
+L100160,INLAND SALES,Revenue,Domestic Revenue
+L100161,Lease Liability,Liability,Lease Liability
+L100162,Software Subs - Ho,Operating Expense,Software Subscriptions
+L100163,93862 Trem Loans Long - Plant,Liability,Long Term Loans
+L100164,INTANGIBLE ASSETS - MUMBAI,Asset,Intangible Assets
+L100165,COMMISSION INCOME - PLANT,Revenue,Commission Income
+L100166,MISCELLANEOUS EXPENSE,Operating Expense,Miscellaneous Expense
+L100167,92463 And Stationery Printing,Operating Expense,Printing and Stationery
+L100168,Freight Inward,Cost of Sales,Freight Inward
+L100169,26832 STORES AND SPARES - MUMBAI,Cost of Sales,Stores and Spares
+L100170,COMMISSION INCOME,Revenue,Commission Income
+L100171,GOODS INVENTORY FINISHED,Asset,Finished Goods Inventory
+L100172,VEHICLE RUNNNIG - MUMBAI,Operating Expense,Vehicle Running
+L100173,19446 TDS PAYABLE,Liability,TDS Payable
+L100174,13478 PF CONTR - UNIT 2,Operating Expense,Provident Fund Contribution
+L100175,GAIN ON ASSET SALE - MUMBAI,Revenue,Gain on Asset Sale
+L100176,77377 Security Dep Received,Liability,Security Deposits Received
+L100177,Service Revenue,Revenue,Service Revenue
+L100178,25469 LICENCE REVENUE,Revenue,Licence Revenue
+L100179,63431 RAW MATERIAL COST,Cost of Sales,Raw Material Cost
+L100180,31910 SHARE CAPITAL,Liability,Share Capital
+L100181,32281 Deferred Rev - Ho,Liability,Deferred Revenue
+L100182,GST INPUT CREDIT,Asset,GST Input Credit
+L100183,PROV FRO LEAVE ENCASHMENT - PUNE,Liability,Provision for Leave Encashment
+L100184,Stock Writeo Ff,Cost of Sales,Inventory Write Off
+L100185,HARDWARE MAINT IT,Operating Expense,IT Hardware Maintenance
+L100186,61786 HOUSEKEEPING,Operating Expense,Housekeeping
+L100187,CARRIAGE OUTWARD,Cost of Sales,Carriage Outward
+L100188,81547 Packing Matl - Ho,Cost of Sales,Packing Material
+L100189,10648 MAINTENANCE REVENUE,Revenue,Maintenance Revenue
+L100190,SHORT TERM BORROWINGS,Liability,Short Term Borrowings
+L100191,Provision For Grat,Liability,Provision for Gratuity
+L100192,PROVN FOR DOUBTFUL DEBTS,Operating Expense,Provision for Doubtful Debts
+L100193,Bk Charges,Operating Expense,Bank Charges
+L100194,16916 & Awges Salary,Operating Expense,Salaries and Wages
+L100195,CARRIAGE OUTWARD,Cost of Sales,Carriage Outward
+L100196,INTEREST PAY,Liability,Interest Payable
+L100197,81539 Work In Progress - Pune,Asset,Work in Progress
+L100198,Export Sales,Revenue,Export Revenue
+L100199,38402 ADVERTISING,Operating Expense,Advertising
+L100200,FOREX LOSS,Operating Expense,Foreign Exchange Loss
+L100201,Bk Current Account,Asset,Bank Current Account
+L100202,99645 DOMESTCI SALES,Revenue,Domestic Revenue
+L100203,FOREIGN EXCHANGE LOSS,Operating Expense,Foreign Exchange Loss
+L100204,INTANGIBLE ASSETS - HO,Asset,Intangible Assets
+L100205,VEHICLE RUNNING,Operating Expense,Vehicle Running
+L100206,CASH IN HN - MUMBAI,Asset,Cash in Hand
+L100207,Security Deposits,Asset,Security Deposits
+L100208,TRADE PAYABLES,Liability,Trade Payables
+L100209,TRAVEL OVERSEAS - UNIT 2,Operating Expense,Travel International
+L100210,44612 VEHICLE RUNNING,Operating Expense,Vehicle Running
+L100211,PLANT AND MACH,Asset,Plant and Machinery
+L100212,Depreciation,Operating Expense,Depreciation
+L100213,51164 DEP - PUNE,Operating Expense,Depreciation
+L100214,20333 TRAINING RVEENUE,Revenue,Training Revenue
+L100215,Tel & Internet - Plant,Operating Expense,Telephone and Internet
+L100216,GRAT - MUMBAI,Operating Expense,Gratuity
+L100217,PROFESSIONAL FEES,Operating Expense,Consulting Fees
+L100218,FINISHED GOODS INV,Asset,Finished Goods Inventory
+L100219,97094 Quality Testing - Mumbai,Cost of Sales,Quality Testing
+L100220,44912 Leasel Iab,Liability,Lease Liability
+L100221,Customs Duty,Cost of Sales,Customs Duty
+L100222,Audit Fees (Old),Operating Expense,Audit Fees
+L100223,SALARIES AND WAGES - PLANT,Operating Expense,Salaries and Wages
+L100224,Lease Liab - Mumbai,Liability,Lease Liability
+L100225,SUBCONTRACT CHARGES (OLD),Cost of Sales,Subcontract Charges
+L100226,Prepaid Exps,Asset,Prepaid Expenses
+L100227,31918 Direct Labour (Old),Cost of Sales,Direct Labour
+L100228,58237 Bk Current Account - Mumbai,Asset,Bank Current Account
+L100229,Doantions,Operating Expense,Donations
+L100230,S/W Subs,Operating Expense,Software Subscriptions
+L100231,77974 Bk Current Account,Asset,Bank Current Account
+L100232,BAD DEBTS W/OFF,Operating Expense,Bad Debts Written Off
+L100233,EXPORT SALES,Revenue,Export Revenue
+L100234,46042 EXPORT REV - HO,Revenue,Export Revenue
+L100235,Prepaid Exp,Asset,Prepaid Expenses
+L100236,Work In Progress,Asset,Work in Progress
+L100237,Salary N Wgs,Operating Expense,Salaries and Wages
+L100238,RATES AND TAXES,Operating Expense,Rates and Taxes
+L100239,Furniture & Fixtures,Asset,Furniture and Fixtures
+L100240,49024 Telephoen And Internet,Operating Expense,Telephone and Internet
+L100241,20661 Warranty Cost,Cost of Sales,Warranty Cost
+L100242,91097 CONVEYACNE DOM,Operating Expense,Travel Domestic
+L100243,Purchase Returns,Cost of Sales,Purchase Returns
+L100244,INTEREST PAYABLE,Liability,Interest Payable
+L100245,59033 PRINTING AND STATIONERY (OLD),Operating Expense,Printing and Stationery
+L100246,89171 PROV FOR GRAT,Liability,Provision for Gratuity
+L100247,LICENCE SALES,Revenue,Licence Revenue
+L100248,84109 WORK IN PROGRESS - MUMBAI,Asset,Work in Progress
+L100249,20476 Grat,Operating Expense,Gratuity
+L100250,91345 RAW MATERIAL COST,Cost of Sales,Raw Material Cost
+L100251,Buildings,Asset,Buildings
+L100252,FINISHED GOODS INV,Asset,Finished Goods Inventory
+L100253,AUDIT FEE,Operating Expense,Audit Fees
+L100254,97529 FACTORY OVERHEAD - PUNE,Cost of Sales,Factory Overhead
+L100255,SERVICE REVENUE - UNIT 2,Revenue,Service Revenue
+L100256,89375 Current Liabilities Other,Liability,Other Current Liabilities
+L100257,34692 Freight Income (Old),Revenue,Freight Income
+L100258,TOOLING COST,Cost of Sales,Tooling Cost
+L100259,WORK IN PROGRESS,Asset,Work in Progress
+L100260,GST OUTPUT LIAB,Liability,GST Output Liability
+L100261,30694 Gain On Asset Sale,Revenue,Gain on Asset Sale
+L100262,Warranty Cost,Cost of Sales,Warranty Cost
+L100263,Commission Incm - Unit 2,Revenue,Commission Income
+L100264,35507 Stores & Spares - Mumbai,Cost of Sales,Stores and Spares
+L100265,Purchase Returns - Pune,Cost of Sales,Purchase Returns
+L100266,65352 HOTEL AND LODGING - HO,Operating Expense,Hotel and Lodging
+L100267,78851 COMMISISON INCM,Revenue,Commission Income
+L100268,Short Term Borrowings,Liability,Short Term Borrowings
+L100269,60346 Power,Operating Expense,Electricity
+L100270,13599 Adv T Osuppliers,Asset,Advance to Suppliers
+L100271,LICENCE REV - HO,Revenue,Licence Revenue
+L100272,PROV FOR DOUBTFUL DEBTS - MUMBAI,Operating Expense,Provision for Doubtful Debts
+L100273,Customs Duty,Cost of Sales,Customs Duty
+L100274,51076 General Reserve,Liability,General Reserve
+L100275,92394 Prov For Gratutiy,Liability,Provision for Gratuity
+L100276,Customs Duty - Unit 2,Cost of Sales,Customs Duty
+L100277,95478 Htoel N Lodging,Operating Expense,Hotel and Lodging
+L100278,RENTAL INC,Revenue,Rental Income
+L100279,52413 CLOSING STOCK - PUNE,Cost of Sales,Closing Stock
+L100280,94892 ADV TO SUPPLIERS,Asset,Advance to Suppliers
+L100281,PACKING MAT,Cost of Sales,Packing Material
+L100282,RAW MATERIAL INVENTORY - UNIT 2,Asset,Raw Material Inventory
+L100283,29912 PURCAHSE RETURNS - HO,Cost of Sales,Purchase Returns
+L100284,87412 PRODUCT REVENUE - PLANT,Revenue,Product Revenue
+L100285,10773 Security Deposits,Asset,Security Deposits
+L100286,IT HARDWARE MAINTENANCE,Operating Expense,IT Hardware Maintenance
+L100287,Sales Proomtion,Operating Expense,Sales Promotion
+L100288,Staff Welfare,Operating Expense,Staff Welfare
+L100289,TRADE PYBL,Liability,Trade Payables
+L100290,87739 FREIGHT INCOME,Revenue,Freight Income
+L100291,10823 Factory Overhead,Cost of Sales,Factory Overhead
+L100292,40458 Adv From Customers,Liability,Advance from Customers
+L100293,CLOSING STOCK,Cost of Sales,Closing Stock
+L100294,58425 AND STATIONERY PRITNING,Operating Expense,Printing and Stationery
+L100295,Pf Contr,Operating Expense,Provident Fund Contribution
+L100296,FIXED DEP,Asset,Fixed Deposits
+L100297,76165 AUDIT CHARGES - MUMBAI,Operating Expense,Audit Fees
+L100298,Licence Revenue,Revenue,Licence Revenue
+L100299,Sucbontract Chgs - Ho,Cost of Sales,Subcontract Charges
+L100300,14280 Security Charges,Operating Expense,Security Charges
+L100301,Bank Cahrges,Operating Expense,Bank Charges
+L100302,23230 EPF CONTRIBUTION,Operating Expense,Provident Fund Contribution
+L100303,PREPAID EXPNS,Asset,Prepaid Expenses
+L100304,21150 Purchase Returns,Cost of Sales,Purchase Returns
+L100305,INPUT CREDIT GST,Asset,GST Input Credit
+L100306,SECURITY DEPOSITS RECEIVED,Liability,Security Deposits Received
+L100307,PREPAID EXP,Asset,Prepaid Expenses
+L100308,18480 CONVEYANCE INTERNATIONAL,Operating Expense,Travel International
+L100309,84645 N Machp Lant - Plant,Asset,Plant and Machinery
+L100310,General Reserve - Pune,Liability,General Reserve
+L100311,69835 DIVIDEND INC,Revenue,Dividend Income
+L100312,74888 Advertising,Operating Expense,Advertising
+L100313,61197 Intnagible Assets,Asset,Intangible Assets
+L100314,Provn For Doubtfu Ldebts,Operating Expense,Provision for Doubtful Debts
+L100315,62769 ADVERITSING,Operating Expense,Advertising
+L100316,24067 REPAIRS & MAINTENANCE,Operating Expense,Repairs and Maintenance
+L100317,MATL COST RAW,Cost of Sales,Raw Material Cost
+L100318,TRADE PYBL,Liability,Trade Payables
+L100319,10915 PREPAID EXPS - UNIT 2,Asset,Prepaid Expenses
+L100320,Ln,Asset,Land
+L100321,Buildings - Mumbai,Asset,Buildings
+L100322,82850 TRADE DEBTORS,Asset,Trade Receivables
+L100323,Customs Duty,Cost of Sales,Customs Duty
+L100324,IT HARDWARE MAINTENANCE,Operating Expense,IT Hardware Maintenance
+L100325,61880 MISCELLANEOUS EXPENSE - PUNE,Operating Expense,Miscellaneous Expense
+L100326,SALARY CREDITORS,Liability,Salary Payable
+L100327,HOUSEKEEPING - PLANT,Operating Expense,Housekeeping
+L100328,37744 Marketing Veents,Operating Expense,Marketing Events
+L100329,GAIN ON ASSET SALE - UNIT 2,Revenue,Gain on Asset Sale
+L100330,DIVIDEND INCOME,Revenue,Dividend Income
+L100331,Consultanc Yfee,Operating Expense,Consulting Fees
+L100332,49513 PF CONTR,Operating Expense,Provident Fund Contribution
+L100333,Purchase Returns,Cost of Sales,Purchase Returns
+L100334,TRADE DEBTORS - PUNE,Asset,Trade Receivables
+L100335,MAINT REVN,Revenue,Maintenance Revenue
+L100336,58030 LAND,Asset,Land
+L100337,Tds Payable,Liability,TDS Payable
+L100338,Interest Expn,Operating Expense,Interest Expense
+L100339,76503 Rental Income (Old),Revenue,Rental Income
+L100340,REPAIRS AND MAINTENANCE,Operating Expense,Repairs and Maintenance
+L100341,21780 BK CHGS,Operating Expense,Bank Charges
+L100342,Intangible Assets,Asset,Intangible Assets
+L100343,Amortisation,Operating Expense,Amortisation
+L100344,Conveyance Dom,Operating Expense,Travel Domestic
+L100345,52652 Vehicle Running,Operating Expense,Vehicle Running
+L100346,39005 It Hardware Maint,Operating Expense,IT Hardware Maintenance
+L100347,91521 SERIVCE REVENUE,Revenue,Service Revenue
+L100348,27958 CONSULTING FEE - HO,Operating Expense,Consulting Fees
+L100349,21436 SHARE CAPITAL,Liability,Share Capital
+L100350,S/W SUBS (OLD),Operating Expense,Software Subscriptions
+L100351,WORK CHARGES JOB,Cost of Sales,Job Work Charges
+L100352,Bk Chg,Operating Expense,Bank Charges
+L100353,PURCHASE RETURNS,Cost of Sales,Purchase Returns
+L100354,77257 Palnt & Mach,Asset,Plant and Machinery
+L100355,17481 Finished Goods Inventory - Pune,Asset,Finished Goods Inventory
+L100356,97535 Depreciation,Operating Expense,Depreciation
+L100357,66341 DISCOUNT RECEIVED,Revenue,Discount Received
+L100358,Commission Incm - Plant,Revenue,Commission Income
+L100359,Dividend Income,Revenue,Dividend Income
+L100360,HOTEL AND LODGING - PLANT,Operating Expense,Hotel and Lodging
+L100361,69231 ADVANCE TO SUPPLIERS,Asset,Advance to Suppliers
+L100362,32191 Software Subscriptions,Operating Expense,Software Subscriptions
+L100363,65652 Subs Revenue - Pune,Revenue,Subscription Revenue
+L100364,Maint Rev,Revenue,Maintenance Revenue
+L100365,Output Liab Gst,Liability,GST Output Liability
+L100366,INTANGIBLE ASSETS - PUNE,Asset,Intangible Assets
+L100367,20085 EPF CONTRIBUTION - PUNE,Operating Expense,Provident Fund Contribution
+L100368,78353 SALARY PYBL,Liability,Salary Payable
+L100369,85245 Royalty Income,Revenue,Royalty Income
+L100370,Purchase Returns - Ho,Cost of Sales,Purchase Returns
+L100371,Salaries N Wages,Operating Expense,Salaries and Wages
+L100372,52368 FREIGHT INCOME,Revenue,Freight Income
+L100373,16430 INVENTORY WRITE OFF - MUMBAI,Cost of Sales,Inventory Write Off
+L100374,AUDIT FEES,Operating Expense,Audit Fees
+L100375,Capital Work In Progress,Asset,Capital Work in Progress
+L100376,Security Deposits,Asset,Security Deposits
+L100377,GST OUTPUT LIAB,Liability,GST Output Liability
+L100378,Current Liabilities Other,Liability,Other Current Liabilities
+L100379,GAIN ON ASSET SALE,Revenue,Gain on Asset Sale
+L100380,Customs Duty,Cost of Sales,Customs Duty
+L100381,14902 Debts Wo Bad,Operating Expense,Bad Debts Written Off
+L100382,12475 DISCUONT RECEIVED,Revenue,Discount Received
+L100383,92472 Depn (Old),Operating Expense,Depreciation
+L100384,56347 Raw Material Cost,Cost of Sales,Raw Material Cost
+L100385,38370 COMMISSION INCOME,Revenue,Commission Income
+L100386,98901 Foreign Exchange Loss,Operating Expense,Foreign Exchange Loss
+L100387,EXPORT REV,Revenue,Export Revenue
+L100388,Dividend Income,Revenue,Dividend Income
+L100389,PRONV FOR DOUBTFUL DEBTS,Operating Expense,Provision for Doubtful Debts
+L100390,87605 Professional Charges - Unit 2,Operating Expense,Consulting Fees
+L100391,31203 BONUS,Operating Expense,Bonus
+L100392,LEASE LIAB,Liability,Lease Liability
+L100393,WIP (OLD),Asset,Work in Progress
+L100394,Training Exp,Operating Expense,Training Expense
+L100395,17472 Freight Incm (Old),Revenue,Freight Income
+L100396,44112 MEMBERSHIP & SUBSCRIPTIONS,Operating Expense,Membership and Subscriptions
+L100397,29178 Furniture N Fixtures,Asset,Furniture and Fixtures
+L100398,HOUSEKEPEING,Operating Expense,Housekeeping
+L100399,13445 INTANGIBLE ASSETS - MUMBAI,Asset,Intangible Assets
+L100400,RAW MATL SOTCK,Asset,Raw Material Inventory
+L100401,38257 Audit Charges,Operating Expense,Audit Fees
+L100402,Plant And Machy,Asset,Plant and Machinery
+L100403,Fxl Oss,Operating Expense,Foreign Exchange Loss
+L100404,22121 GENERAL ERSERVE,Liability,General Reserve
+L100405,STORES&  SPARES - PLANT,Cost of Sales,Stores and Spares
+L100406,Int Creditors,Liability,Interest Payable
+L100407,Closing Stock (Old),Cost of Sales,Closing Stock
+L100408,96368 LICENCE SALES,Revenue,Licence Revenue
+L100409,Freight Inward - Plant,Cost of Sales,Freight Inward
+L100410,INSUR PREMIUM - PUNE,Operating Expense,Insurance Premium
+L100411,39418 TRADE PYBL - PLANT,Liability,Trade Payables
+L100412,CURRENT LIABILITIES OTHER,Liability,Other Current Liabilities
+L100413,76278 MISCELLANEOUS EXPENSE - MUMBAI,Operating Expense,Miscellaneous Expense
+L100414,GST INPUT CREDIT - UNIT 2,Asset,GST Input Credit
+L100415,19620 EPF PAYBALE,Liability,Provident Fund Payable
+L100416,Forex Gain - Mumbai,Revenue,Foreign Exchange Gain
+L100417,50859 Professional Fee - Unit 2,Operating Expense,Consulting Fees
+L100418,Sales Promotion,Operating Expense,Sales Promotion
+L100419,56302 Share Capital,Liability,Share Capital
+L100420,DIVIDEND INCOME,Revenue,Dividend Income
+L100421,73797 Advertising,Operating Expense,Advertising
+L100422,20515 Retained Earnings,Liability,Retained Earnings
+L100423,N Maint Repairs - Mumbai,Operating Expense,Repairs and Maintenance
+L100424,MEALS & ENTERTAINMENT,Operating Expense,Meals and Entertainment
+L100425,64751 General Reserve,Liability,General Reserve
+L100426,96468 FX LOSS,Operating Expense,Foreign Exchange Loss
+L100427,Bank Currenta C,Asset,Bank Current Account
+L100428,22403 CAPITAL WORK IN PROGRESS,Asset,Capital Work in Progress
+L100429,GAIN ON ASSET SALE,Revenue,Gain on Asset Sale
+L100430,POSTAGE AND COURIER - PUNE,Operating Expense,Postage and Courier
+L100431,MRAKETING EVENTS - UNIT 2,Operating Expense,Marketing Events
+L100432,GENERAL RESERVE,Liability,General Reserve
+L100433,56316 BK CURRENT ACCOUNT - PLANT,Asset,Bank Current Account
+L100434,70329 TRADE PAYABLES,Liability,Trade Payables
+L100435,63163 Computers,Asset,Computers
+L100436,Exchange Loss Foreign,Operating Expense,Foreign Exchange Loss
+L100437,Freight Incm,Revenue,Freight Income
+L100438,Miscellaneous Expense - Unit 2,Operating Expense,Miscellaneous Expense
+L100439,41052 GRANT INCM,Revenue,Grant Income
+L100440,Factory Overhead,Cost of Sales,Factory Overhead
+L100441,Packing Material,Cost of Sales,Packing Material
+L100442,Purchase Returns,Cost of Sales,Purchase Returns
+L100443,93880 Int Xepn - Pune,Operating Expense,Interest Expense
+L100444,Cash In Hn - Mumbai,Asset,Cash in Hand
+L100445,54348 Housekeeping,Operating Expense,Housekeeping
+L100446,63781 Gst Input Credit,Asset,GST Input Credit
+L100447,14634 Security Deposits,Asset,Security Deposits
+L100448,SALES PROMOTION,Operating Expense,Sales Promotion
+L100449,89230 VEHICLES - HO,Asset,Vehicles
+L100450,Electricity - Mumbai,Operating Expense,Electricity
+L100451,WARRANTY COST,Cost of Sales,Warranty Cost
+L100452,55404 Susbcription Revn,Revenue,Subscription Revenue
+L100453,Doemstic Revn,Revenue,Domestic Revenue
+L100454,OPENING STOCK - MUMBAI,Cost of Sales,Opening Stock
+L100455,Security Charges,Operating Expense,Security Charges
+L100456,Commission Income - Mumbai,Revenue,Commission Income
+L100457,RETAINED EARNINGS,Liability,Retained Earnings
+L100458,78549 Conveyance Intl - Ho,Operating Expense,Travel International
+L100459,OTHER CURRENT LIABILITIES,Liability,Other Current Liabilities
+L100460,SAL AND WGS,Operating Expense,Salaries and Wages
+L100461,MARKETING EVENTS,Operating Expense,Marketing Events
+L100462,41298 LICENCE ERVENUE (OLD),Revenue,Licence Revenue
+L100463,Fx Loss,Operating Expense,Foreign Exchange Loss
+L100464,Tooling Cost,Cost of Sales,Tooling Cost
+L100465,TRAINING REVENUE,Revenue,Training Revenue
+L100466,OPENING STOCK - PUNE,Cost of Sales,Opening Stock
+L100467,Housekeeping - Ho,Operating Expense,Housekeeping
+L100468,40282 Power N Fuel,Cost of Sales,Power and Fuel
+L100469,LEASE LIABILITY,Liability,Lease Liability
+L100470,COMPUTERS,Asset,Computers
+L100471,OFFICE RNET,Operating Expense,Office Rent
+L100472,16116 Dividend Income,Revenue,Dividend Income
+L100473,63561 Trvl International,Operating Expense,Travel International
+L100474,Tds Payable,Liability,TDS Payable
+L100475,CLOSING STOCK,Cost of Sales,Closing Stock
+L100476,SECURITY CHARGES - PLANT,Operating Expense,Security Charges
+L100477,32180 LOCAL REVENUE,Revenue,Domestic Revenue
+L100478,95267 OFFICE RENT,Operating Expense,Office Rent
+L100479,53277 QUALITY TESTING,Cost of Sales,Quality Testing
+L100480,Buildings - Mumbai,Asset,Buildings
+L100481,23543 Int Pay,Liability,Interest Payable
+L100482,SUBS REVENUE,Revenue,Subscription Revenue
+L100483,97539 Intreest Exp,Operating Expense,Interest Expense
+L100484,RENTAL INCOME - MUMBAI,Revenue,Rental Income
+L100485,95555 Sales Promotion,Operating Expense,Sales Promotion
+L100486,IN HN CASH (OLD),Asset,Cash in Hand
+L100487,64361 CONSULTING FEE,Operating Expense,Consulting Fees
+L100488,RAW MATERIAL COST,Cost of Sales,Raw Material Cost
+L100489,37874 Share Capital,Liability,Share Capital
+L100490,TRAINING REVN,Revenue,Training Revenue
+L100491,COMMISSINO INC,Revenue,Commission Income
+L100492,24928 OFFICE RENT,Operating Expense,Office Rent
+L100493,RECRUITMENT OCST - MUMBAI,Operating Expense,Recruitment Cost
+L100494,88360 SUBCONTRATC CHG - MUMBAI,Cost of Sales,Subcontract Charges
+L100495,63737 COMMISSION INCOME,Revenue,Commission Income
+L100496,For Leave Encashment Prov - Plant,Liability,Provision for Leave Encashment
+L100497,74459 CONSULTANCY REV,Revenue,Consulting Revenue
+L100498,44568 Advertising,Operating Expense,Advertising
+L100499,OTHER CURRENT LIBAILITIES,Liability,Other Current Liabilities
+L100500,92886 RENTAL INCOME,Revenue,Rental Income
+L100501,DEPOSTIS RECEIVED SECURITY,Liability,Security Deposits Received
+L100502,71770 Hardware Amc It - Mumbai,Operating Expense,IT Hardware Maintenance
+L100503,12721 MAINTENANCE REVENUE,Revenue,Maintenance Revenue
+L100504,Product Slaes - Mumbai,Revenue,Product Revenue
+L100505,74253 Opening Stock - Pune,Cost of Sales,Opening Stock
+L100506,DEFERREDR EV,Liability,Deferred Revenue
+L100507,58127 POWER & FUEL - PLANT,Cost of Sales,Power and Fuel
+L100508,ROYALTY INCOME,Revenue,Royalty Income
+L100509,INT PAY,Liability,Interest Payable
+L100510,INTEERST INCM,Revenue,Interest Income
+L100511,Share Capital,Liability,Share Capital
+L100512,Advt - Plant,Operating Expense,Advertising
+L100513,Plant N Mach - Ho,Asset,Plant and Machinery
+L100514,FX GAIN - UNIT 2,Revenue,Foreign Exchange Gain
+L100515,STOCK WRITE OFF,Cost of Sales,Inventory Write Off
+L100516,32867 Bonus,Operating Expense,Bonus
+L100517,INT PAYABLE,Liability,Interest Payable
+L100518,46765 Production Consumables - Pune,Cost of Sales,Production Consumables
+L100519,22495 Qualiyt Testing,Cost of Sales,Quality Testing
+L100520,IT HARDWARE MAINTENANCE,Operating Expense,IT Hardware Maintenance
+L100521,Amortisation,Operating Expense,Amortisation
+L100522,57910 Insurance Premium,Operating Expense,Insurance Premium
+L100523,Accrude Exp,Liability,Accrued Expenses
+L100524,73097 Int Pay,Liability,Interest Payable
+L100525,21108 MAINTENANCE SALES,Revenue,Maintenance Revenue
+L100526,17890 Rental Nic,Revenue,Rental Income
+L100527,78135 Royalty Exp,Cost of Sales,Royalty Expense
+L100528,N ENTERTAINMENT MEALS,Operating Expense,Meals and Entertainment
+L100529,58159 MAINTENANCE REVEUNE,Revenue,Maintenance Revenue
+L100530,50911 FOREX GAIN - PUNE,Revenue,Foreign Exchange Gain
+L100531,OUTPUT LIAB GST (OLD),Liability,GST Output Liability
+L100532,Gst Input Credit,Asset,GST Input Credit
+L100533,50710 OUTPUT LIABILITY GST,Liability,GST Output Liability
+L100534,Gain On Asset Sale - Mumbai,Revenue,Gain on Asset Sale
+L100535,PACKING MATERIAL,Cost of Sales,Packing Material
+L100536,Dep Received Security,Liability,Security Deposits Received
+L100537,Security Deposit Received,Liability,Security Deposits Received
+L100538,TRAVEL INLAND,Operating Expense,Travel Domestic
+L100539,24735 INT EPXENSE,Operating Expense,Interest Expense
+L100540,SALARIES & WGS,Operating Expense,Salaries and Wages
+L100541,Salary Pybl,Liability,Salary Payable
+L100542,MISCELLANEOUS EXPENSE,Operating Expense,Miscellaneous Expense
+L100543,DEFERRED REVENUE,Liability,Deferred Revenue
+L100544,Scrap Sales - Unit 2,Revenue,Scrap Sales
+L100545,Raw Mat Inventory - Plant,Asset,Raw Material Inventory
+L100546,Membership & Subs,Operating Expense,Membership and Subscriptions
+L100547,GRAT,Operating Expense,Gratuity
+L100548,10435 SALES PROMOTION,Operating Expense,Sales Promotion
+L100549,Sales Promotion - Pune,Operating Expense,Sales Promotion
+L100550,71597 Furniture And Fixtures,Asset,Furniture and Fixtures
+L100551,13512 CLOSING STOCK,Cost of Sales,Closing Stock
+L100552,TOOLING COST - MUMBAI,Cost of Sales,Tooling Cost
+L100553,41474 Short Term Borrowings - Mumbai,Liability,Short Term Borrowings
+L100554,MOBILE&  INTERNET,Operating Expense,Telephone and Internet
+L100555,PREPAID EXPENSES - UNIT 2,Asset,Prepaid Expenses
+L100556,10569 And Entertainment Meals,Operating Expense,Meals and Entertainment
+L100557,Rates N Taexs - Unit 2,Operating Expense,Rates and Taxes
+L100558,78622 ROYALTY INCM,Revenue,Royalty Income
+L100559,40667 ROYALTY INC,Revenue,Royalty Income
+L100560,SALES PROMOTION - PUNE,Operating Expense,Sales Promotion
+L100561,83748 ROYALT YINC - MUMBAI,Revenue,Royalty Income
+L100562,RECRUITMENT COST,Operating Expense,Recruitment Cost
+L100563,28239 SUBCONTRATC CHGS,Cost of Sales,Subcontract Charges
+L100564,SHORT TERM BORROWINGS,Liability,Short Term Borrowings
+L100565,24823 HARDWARE MAINTENANCE IT,Operating Expense,IT Hardware Maintenance
+L100566,54044 Training Expense,Operating Expense,Training Expense
+L100567,98588 INPUT CREDIT GST,Asset,GST Input Credit
+L100568,67344 N TAXES RATES - UNIT 2,Operating Expense,Rates and Taxes
+L100569,BONUS (OLD),Operating Expense,Bonus
+L100570,It Hardware Maint,Operating Expense,IT Hardware Maintenance
+L100571,Deferred Sales,Liability,Deferred Revenue
+L100572,33102 Job Work Cahrges,Cost of Sales,Job Work Charges
+L100573,94339 OFFICE RENT,Operating Expense,Office Rent
+L100574,Matl Inventory Raw,Asset,Raw Material Inventory
+L100575,74189 Tds Pbyl,Liability,TDS Payable
+L100576,Packing Material,Cost of Sales,Packing Material
+L100577,SECURITY DEPOSITS RECEIVED - PUNE,Liability,Security Deposits Received
+L100578,35628 Freight Inward,Cost of Sales,Freight Inward
+L100579,79902 Bonus,Operating Expense,Bonus
+L100580,General Reserve,Liability,General Reserve
+L100581,Security Dep - Plant,Asset,Security Deposits
+L100582,Advt - Pune,Operating Expense,Advertising
+L100583,Audit Fees - Plant,Operating Expense,Audit Fees
+L100584,SHARE CAPITAL,Liability,Share Capital
+L100585,88397 TRAINING EXP,Operating Expense,Training Expense
+L100586,28210 CURRENT LIABILITIES OTHER (OLD),Liability,Other Current Liabilities
+L100587,68475 Power & Fuel,Cost of Sales,Power and Fuel
+L100588,CONVEYANC EINL&,Operating Expense,Travel Domestic
+L100589,Power,Operating Expense,Electricity
+L100590,TRAINING REVENUE,Revenue,Training Revenue
+L100591,ADV FROM CUSTOMERS,Liability,Advance from Customers
+L100592,36990 DEFERRED SALES,Liability,Deferred Revenue
+L100593,31705 Membership & Subscriptions,Operating Expense,Membership and Subscriptions
+L100594,PRODUCT REVENUE,Revenue,Product Revenue
+L100595,Tsd Pay,Liability,TDS Payable
+L100596,ROYATLY EXPS - PUNE,Cost of Sales,Royalty Expense
+L100597,OUTPUT LIABILITY GST,Liability,GST Output Liability
+L100598,40449 EXPORT REVENUE,Revenue,Export Revenue
+L100599,& Courier Postage,Operating Expense,Postage and Courier

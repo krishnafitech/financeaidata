@@ -1,0 +1,121 @@
+Issue,Kind,Start_Day,Daily_Amount,Blocked_Days
+DQ1000,Mapping to retired member,1,24285.0,0
+DQ1001,Missing level,3,188767.0,0
+DQ1002,Unmapped account,3,9013.0,0
+DQ1003,Load difference,8,52120.0,0
+DQ1004,Unmapped account,12,49179.0,0
+DQ1005,Missing level,15,134877.0,0
+DQ1006,Mapping to retired member,16,53538.0,0
+DQ1007,Load difference,18,25686.0,0
+DQ1008,Mapping to retired member,21,80734.0,0
+DQ1009,Load difference,22,8396.0,20
+DQ1010,Unmapped account,23,104642.0,20
+DQ1011,Missing level,33,15146.0,0
+DQ1012,Mapping to retired member,36,11120.0,0
+DQ1013,Missing level,37,22518.0,0
+DQ1014,Missing level,37,38553.0,0
+DQ1015,Missing level,40,91470.0,20
+DQ1016,Unmapped account,44,27544.0,0
+DQ1017,Unmapped account,44,94508.0,20
+DQ1018,Mapping to retired member,44,129005.0,0
+DQ1019,Missing level,44,31651.0,0
+DQ1020,Load difference,45,10137.0,0
+DQ1021,Unmapped account,48,120052.0,0
+DQ1022,Load difference,50,51952.0,20
+DQ1023,Missing level,51,2322.0,20
+DQ1024,Unmapped account,51,10049.0,0
+DQ1025,Unmapped account,58,43744.0,0
+DQ1026,Missing level,60,6103.0,0
+DQ1027,Unmapped account,61,14975.0,0
+DQ1028,Load difference,61,3917.0,20
+DQ1029,Load difference,61,61264.0,0
+DQ1030,Load difference,67,49711.0,0
+DQ1031,Missing level,67,45659.0,0
+DQ1032,Unmapped account,70,238403.0,0
+DQ1033,Missing level,71,22963.0,20
+DQ1034,Missing level,72,24936.0,20
+DQ1035,Mapping to retired member,73,501772.0,20
+DQ1036,Missing level,74,6693.0,0
+DQ1037,Mapping to retired member,76,93705.0,0
+DQ1038,Missing level,78,6571.0,0
+DQ1039,Mapping to retired member,81,49372.0,0
+DQ1040,Unmapped account,81,568364.0,0
+DQ1041,Load difference,88,51677.0,0
+DQ1042,Mapping to retired member,89,13315.0,0
+DQ1043,Unmapped account,90,805711.0,20
+DQ1044,Load difference,90,17909.0,0
+DQ1045,Missing level,92,27776.0,20
+DQ1046,Load difference,96,53943.0,0
+DQ1047,Missing level,104,6340.0,20
+DQ1048,Load difference,106,154760.0,0
+DQ1049,Unmapped account,106,297888.0,0
+DQ1050,Missing level,107,97382.0,0
+DQ1051,Unmapped account,107,55797.0,0
+DQ1052,Missing level,111,29909.0,0
+DQ1053,Missing level,111,115008.0,0
+DQ1054,Load difference,114,605.0,0
+DQ1055,Missing level,114,30878.0,0
+DQ1056,Load difference,116,50664.0,0
+DQ1057,Mapping to retired member,117,2749.0,0
+DQ1058,Missing level,117,63197.0,0
+DQ1059,Missing level,123,30768.0,0
+DQ1060,Unmapped account,126,34720.0,20
+DQ1061,Mapping to retired member,127,41432.0,20
+DQ1062,Missing level,133,76702.0,0
+DQ1063,Unmapped account,134,65864.0,0
+DQ1064,Unmapped account,135,9428.0,0
+DQ1065,Unmapped account,136,31193.0,0
+DQ1066,Load difference,141,28660.0,0
+DQ1067,Missing level,144,38175.0,0
+DQ1068,Load difference,146,16841.0,20
+DQ1069,Unmapped account,147,128131.0,20
+DQ1070,Unmapped account,151,197978.0,0
+DQ1071,Missing level,151,262553.0,20
+DQ1072,Load difference,153,432504.0,0
+DQ1073,Missing level,153,253030.0,0
+DQ1074,Mapping to retired member,156,19972.0,0
+DQ1075,Mapping to retired member,157,16339.0,0
+DQ1076,Mapping to retired member,158,21657.0,20
+DQ1077,Load difference,159,75055.0,20
+DQ1078,Missing level,162,30676.0,20
+DQ1079,Unmapped account,164,131718.0,0
+DQ1080,Unmapped account,165,310366.0,0
+DQ1081,Load difference,166,20757.0,0
+DQ1082,Unmapped account,167,129783.0,0
+DQ1083,Mapping to retired member,167,21789.0,0
+DQ1084,Missing level,169,6999.0,0
+DQ1085,Load difference,171,6978.0,0
+DQ1086,Load difference,171,23984.0,0
+DQ1087,Unmapped account,171,3075.0,20
+DQ1088,Unmapped account,173,69502.0,0
+DQ1089,Missing level,177,258819.0,0
+DQ1090,Missing level,179,7986.0,20
+DQ1091,Mapping to retired member,185,23515.0,20
+DQ1092,Unmapped account,187,270121.0,0
+DQ1093,Mapping to retired member,188,57034.0,20
+DQ1094,Mapping to retired member,188,46834.0,0
+DQ1095,Missing level,191,25848.0,0
+DQ1096,Unmapped account,192,136524.0,0
+DQ1097,Missing level,194,55716.0,0
+DQ1098,Load difference,196,8871.0,0
+DQ1099,Missing level,197,1538.0,0
+DQ1100,Missing level,197,1112.0,0
+DQ1101,Missing level,199,85389.0,0
+DQ1102,Mapping to retired member,201,25696.0,20
+DQ1103,Mapping to retired member,203,238606.0,20
+DQ1104,Mapping to retired member,206,70474.0,0
+DQ1105,Mapping to retired member,207,6949.0,20
+DQ1106,Missing level,208,52971.0,20
+DQ1107,Mapping to retired member,213,171000.0,0
+DQ1108,Load difference,213,11245.0,0
+DQ1109,Unmapped account,217,18744.0,0
+DQ1110,Mapping to retired member,219,349159.0,0
+DQ1111,Mapping to retired member,219,3751.0,0
+DQ1112,Unmapped account,221,8801.0,20
+DQ1113,Unmapped account,222,142209.0,0
+DQ1114,Mapping to retired member,227,47037.0,20
+DQ1115,Mapping to retired member,229,8224.0,20
+DQ1116,Mapping to retired member,232,5476.0,20
+DQ1117,Missing level,233,66336.0,0
+DQ1118,Missing level,235,176055.0,20
+DQ1119,Unmapped account,237,106357.0,0
