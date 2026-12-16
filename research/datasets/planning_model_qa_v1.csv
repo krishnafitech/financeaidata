@@ -1,0 +1,76 @@
+Question,Gold_Section,Phrasing
+When are actuals locked?,Versions > Actuals,Documentation words
+Can a budget owner change last month's actual numbers?,Versions > Actuals,Everyday words
+When does Budget FY27 open?,Versions > Budget FY27,Documentation words
+When is the 2027 budget frozen?,Versions > Budget FY27,Everyday words
+How many months does the rolling forecast cover?,Versions > Rolling Forecast,Documentation words
+How far ahead does the monthly outlook go?,Versions > Rolling Forecast,Everyday words
+Who can create a scenario version?,Versions > Scenario versions,Documentation words
+Who is allowed to set up a what-if copy?,Versions > Scenario versions,Everyday words
+When does the fiscal year start?,Calendar > Fiscal year,Documentation words
+Which months are in the first quarter?,Calendar > Fiscal year,Everyday words
+On which business day does close finish?,Calendar > Close timetable,Documentation words
+When can I see last month's numbers in the model?,Calendar > Close timetable,Everyday words
+When do GL actuals load?,Integration > GL actuals,Documentation words
+How do ledger balances get into the plan?,Integration > GL actuals,Everyday words
+What happens to unmapped accounts?,Integration > Unmapped accounts,Documentation words
+Where does an ERP account with no mapping end up?,Integration > Unmapped accounts,Everyday words
+When does worker data load from HR?,Integration > HR data,Documentation words
+How often is employee information refreshed?,Integration > HR data,Everyday words
+Which FX rate is used for income statement accounts?,Integration > FX rates,Documentation words
+What exchange rate applies to the P&L?,Integration > FX rates,Everyday words
+When does the export to the BI warehouse run?,Integration > Outbound to BI,Documentation words
+How does plan data reach the reporting warehouse?,Integration > Outbound to BI,Everyday words
+How do cost centers roll up?,Levels > Cost center hierarchy,Documentation words
+Why can't I load data to a new cost centre?,Levels > Cost center hierarchy,Everyday words
+Who submits the budget for a cost center?,Levels > Level owners,Documentation words
+What can a cost centre manager see?,Levels > Level owners,Everyday words
+How is personnel cost calculated?,Accounts > Personnel accounts,Documentation words
+What percentage are benefits?,Accounts > Personnel accounts,Everyday words
+How is gross margin calculated?,Accounts > Gross margin,Documentation words
+Can I type a number into GM?,Accounts > Gross margin,Everyday words
+How is shared IT cost allocated?,Accounts > Allocations,Documentation words
+What driver splits facilities cost?,Accounts > Allocations,Everyday words
+How is depreciation calculated for capital projects?,Accounts > Capex,Documentation words
+When does an asset start depreciating?,Accounts > Capex,Everyday words
+How are open roles entered on the Personnel sheet?,Sheets > Personnel sheet,Documentation words
+Where do I add a to-be-hired position?,Sheets > Personnel sheet,Everyday words
+What goes on the Expense sheet?,Sheets > Expense sheet,Documentation words
+Where do I plan travel and software spend?,Sheets > Expense sheet,Everyday words
+How is revenue planned?,Sheets > Revenue sheet,Documentation words
+How is the top line built?,Sheets > Revenue sheet,Everyday words
+How does the spread tool split an annual amount?,Sheets > Spread tool,Documentation words
+Can I phase a yearly number using last year's shape?,Sheets > Spread tool,Everyday words
+When is the budget submission deadline?,Workflow > Budget submission,Documentation words
+By what date must owners hand in their numbers?,Workflow > Budget submission,Everyday words
+Who approves a submitted budget?,Workflow > Approvals,Documentation words
+Who signs off the plan after the department head?,Workflow > Approvals,Everyday words
+When is the rolling forecast updated?,Workflow > Forecast cycle,Documentation words
+Which week do we refresh the outlook?,Workflow > Forecast cycle,Everyday words
+What roles exist in the model?,Security > Roles,Documentation words
+Who can change the model structure?,Security > Roles,Everyday words
+How do I request access?,Security > Access requests,Documentation words
+How often are user permissions reviewed?,Security > Access requests,Everyday words
+What does the variance report compare?,Reports > Variance report,Documentation words
+Where can I see actual against budget year to date?,Reports > Variance report,Everyday words
+What does the headcount report show?,Reports > Headcount report,Documentation words
+Where can I see open positions by department?,Reports > Headcount report,Everyday words
+How many reports are in the board pack?,Reports > Board pack,Documentation words
+When is the quarterly board PDF produced?,Reports > Board pack,Everyday words
+How long are old versions kept?,Data > Retention,Documentation words
+Can an archived plan be brought back?,Data > Retention,Everyday words
+What is the tax rate in Brazil?,,Not covered
+Who is the CFO of the company?,,Not covered
+How do I reset my password?,,Not covered
+What is the travel policy limit for hotels?,,Not covered
+When is the annual audit?,,Not covered
+How is inventory valued?,,Not covered
+What is the bonus percentage for managers?,,Not covered
+Which ERP do we use for procurement?,,Not covered
+What is the cost of capital?,,Not covered
+How are intercompany eliminations done?,,Not covered
+When are salaries paid?,,Not covered
+What is the revenue recognition policy?,,Not covered
+How many employees are in the sales team?,,Not covered
+Which bank holds the main account?,,Not covered
+When does the office close for Diwali?,,Not covered

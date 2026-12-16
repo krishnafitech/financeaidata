@@ -16,6 +16,10 @@ Write-ups: [financeaidata.com](https://financeaidata.com/)
 | R06 | [Load reconciliation: finding the cause of each break, rules against a learned model](R06_load_reconciliation_break_causes.ipynb) | [recon_breaks_v1.csv](datasets/recon_breaks_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R06_load_reconciliation_break_causes.ipynb) |
 | R07 | [Duplicate supplier invoices: four checks with planted duplicates and look-alikes](R07_duplicate_invoice_detection_benchmark.ipynb) | [duplicate_invoices_v1.csv](datasets/duplicate_invoices_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R07_duplicate_invoice_detection_benchmark.ipynb) |
 | R08 | [A year of data quality checks: how often to run them, and what the reviewer sees first](R08_data_quality_check_cadence_simulation.ipynb) | [dq_issues_v1.csv](datasets/dq_issues_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R08_data_quality_check_cadence_simulation.ipynb) |
+| R09 | [Forecasting across a cost center tree: bottom-up, top-down or reconciled](R09_forecasting_across_a_cost_center_tree.ipynb) | [cost_center_tree_v1.csv](datasets/cost_center_tree_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R09_forecasting_across_a_cost_center_tree.ipynb) |
+| R10 | [Forecast error by horizon: how far ahead is a rolling forecast useful?](R10_forecast_error_by_horizon.ipynb) | [forecast_horizon_v1.csv](datasets/forecast_horizon_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R10_forecast_error_by_horizon.ipynb) |
+| R11 | [Personnel cost: driver-based forecast against a statistical one](R11_driver_based_vs_statistical_personnel_forecast.ipynb) | [personnel_forecast_companies_v1.csv](datasets/personnel_forecast_companies_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R11_driver_based_vs_statistical_personnel_forecast.ipynb) |
+| R12 | [Answering questions from planning model documentation: four retrieval methods](R12_planning_model_question_answering_benchmark.ipynb) | [planning_model_qa_v1.csv](datasets/planning_model_qa_v1.csv) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/research/R12_planning_model_question_answering_benchmark.ipynb) |
 
 More studies are added every week.
 
@@ -31,6 +35,10 @@ All datasets are synthetic. Names, cost centers, accounts and amounts are invent
 - **recon_breaks_v1.csv**: 320 break lines between a mapped source and a loaded plan over three months: Period, Plan_Account, Cost_Center, Expected, Loaded, Diff, Cause, Entity. Seven causes.
 - **duplicate_invoices_v1.csv**: 5,060 supplier invoices with 60 planted duplicates of six kinds (Duplicate_Of and Kind columns) and 40 suppliers that bill the same amount every month.
 - **dq_issues_v1.csv**: 120 data quality issues over a year of daily loads: Kind, Start_Day, Daily_Amount, Blocked_Days.
+- **cost_center_tree_v1.csv**: 48 cost centers in 8 departments and 2 divisions, 60 months each: Division, Department, Cost_Center, Month, Amount.
+- **forecast_horizon_v1.csv**: 120 accounts x 72 months in four kinds, each with a slow level drift: Account, Kind, Month, Amount.
+- **personnel_forecast_companies_v1.csv**: 80 simulated companies with headcount, planned hires, attrition, start delay, fill rate and the actual test-year personnel cost.
+- **planning_model_docs_v1.csv** and **planning_model_qa_v1.csv**: 30 documentation sections of a fictional planning model, and 75 questions with the section that answers them (15 are not covered).
 
 ## License
 

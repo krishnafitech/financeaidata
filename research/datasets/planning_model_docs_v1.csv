@@ -1,0 +1,31 @@
+Section,Text
+Versions > Actuals,The Actuals version holds closed months from the general ledger. Actuals are locked through the last closed month and cannot be edited by budget owners.
+Versions > Budget FY27,Budget FY27 is the working budget version for fiscal year 2027. It opens on 1 October and is locked after board approval in March.
+Versions > Rolling Forecast,The Rolling Forecast version is refreshed every month. It holds actuals for closed months and forecast for the next 18 months.
+Versions > Scenario versions,Scenario versions are copies of the forecast used for what-if analysis. Only the FP&A team can create or delete a scenario version.
+Calendar > Fiscal year,"The fiscal year runs from April to March. Quarters are April to June, July to September, October to December and January to March."
+Calendar > Close timetable,Month-end close finishes on business day 5. Actuals are available in the planning model on business day 6.
+Integration > GL actuals,GL actuals load through a scheduled import from the ERP trial balance on business day 6. Source accounts map to plan accounts through the account mapping table.
+Integration > Unmapped accounts,Unmapped source accounts post to the Suspense account. The FP&A team reviews Suspense every close and adds the missing mapping.
+Integration > HR data,"Worker data loads from the HR system every Monday at 06:00. The load brings worker ID, cost center, salary, FTE, hire date and termination date."
+Integration > FX rates,Monthly average and month-end FX rates load from the treasury file on business day 2. Income statement accounts use the average rate and balance sheet accounts use the month-end rate.
+Integration > Outbound to BI,"A nightly export sends actuals, budget and forecast by account, cost center and month to the BI warehouse at 02:00."
+Levels > Cost center hierarchy,"Cost centers roll up to departments, departments to divisions, and divisions to the company. A new cost center must be added as a level before data can load to it."
+Levels > Level owners,Each cost center has one owner who submits its budget. Owners can see their own cost centers and every level below them.
+Accounts > Personnel accounts,"Personnel cost is calculated on the Personnel sheet from salary, FTE, benefits rate and start date. Benefits are 22% of base salary."
+Accounts > Gross margin,Gross margin is revenue total minus cost of revenue. It is a calculated account and cannot be entered directly.
+Accounts > Allocations,Shared IT and facilities cost is allocated to cost centers monthly. IT is allocated by headcount and facilities by square metres.
+Accounts > Capex,"Capital projects are planned on the Capex sheet with amount, start month and useful life. Depreciation is straight line from the month the asset goes live."
+Sheets > Personnel sheet,The Personnel sheet holds one row per worker or open role. Open roles are entered as TBH with a planned start month.
+Sheets > Expense sheet,"The Expense sheet holds non-personnel operating expense by account, cost center and month. Owners enter amounts or use the spread tool."
+Sheets > Revenue sheet,Revenue is planned on the Revenue sheet by product line and region as volume times price.
+Sheets > Spread tool,"The spread tool splits an annual amount into months. It can spread evenly, by last year's pattern, or by a custom pattern."
+Workflow > Budget submission,Budget owners submit by 15 January. The FP&A team reviews submissions and returns them with comments within five business days.
+Workflow > Approvals,A submitted budget is approved by the department head and then by the division CFO. Approved budgets are locked for editing.
+Workflow > Forecast cycle,The rolling forecast is updated in the second week of every month. Owners update the next three months in detail and the rest at account level.
+Security > Roles,"There are four roles: viewer, budget owner, FP&A analyst and administrator. Only administrators can change model structure."
+Security > Access requests,Access is requested through the service desk with the manager's approval. Access is reviewed every quarter.
+Reports > Variance report,"The variance report compares actuals with budget and forecast by account and cost center, with month and year-to-date columns."
+Reports > Headcount report,"The headcount report shows active workers and open roles by cost center, with FTE and monthly cost."
+Reports > Board pack,The board pack is a fixed set of 12 reports exported to PDF after each quarter close.
+Data > Retention,Versions older than three fiscal years are archived. Archived versions can be restored by an administrator on request.
