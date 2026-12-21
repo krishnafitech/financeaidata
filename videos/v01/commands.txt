@@ -1,0 +1,15 @@
+# Commands for the recording, in this order. macOS or Linux, Python 3.12 or later.
+# Run from this folder.
+
+# One time
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python make_recording_files.py   # rebuilds the workbook and diagrams (already included here)
+
+python v01_forecast_backtest.py data
+python v01_forecast_backtest.py test
+python v01_forecast_backtest.py series
+python v01_forecast_backtest.py seeds
+python v01_forecast_backtest.py short
+python v01_forecast_backtest.py flat
