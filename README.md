@@ -2,8 +2,6 @@
 
 Hands-on machine learning and data notebooks for finance systems. Each lab takes one real problem from ERP, EPM or FP&A work, builds test data, applies a simple method, and compares it with how the work is usually done.
 
-By Krishna Singh, Solution Architect in ERP, EPM and FP&A.
-
 ![Finance AI Lab summary](images/00_summary.png)
 
 ## Why I built this
