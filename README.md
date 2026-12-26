@@ -1,4 +1,4 @@
-# AI in ERP and EPM: 40 Python labs for Workday Adaptive Planning, Workday Financials, OneStream, Oracle EPM and FP&A
+# AI in ERP and EPM: 48 Python labs for Workday Adaptive Planning, Workday Financials, OneStream, Oracle EPM and FP&A
 
 Hands-on machine learning and data notebooks for finance systems. Each lab takes one real problem from ERP, EPM or FP&A work, builds test data, applies a simple method, and compares it with how the work is usually done.
 
@@ -16,7 +16,7 @@ Each notebook answers one of those questions with short Python code you can read
 2. Select Runtime > Run all.
 3. The notebook builds its own synthetic data with a fixed seed, so you get the same numbers every time. It saves one dashboard image at the end.
 
-No API keys, no logins, no uploads. It only uses libraries that come with Google Colab: pandas, numpy, scikit-learn, matplotlib.
+No API keys, no logins, no uploads. It only uses libraries that come with Google Colab: pandas, numpy, scikit-learn, matplotlib. Lab 45 also uses DuckDB and installs it if it is missing.
 
 To run locally:
 
@@ -106,14 +106,37 @@ Nifty, sectors, volatility, portfolio risk and SIP outcomes. Education only, not
 | 29 | [A 15-year SIP: what range of outcomes is realistic](indian-markets/29_india_sip_monte_carlo.ipynb) | Monte Carlo SIP outcomes | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/indian-markets/29_india_sip_monte_carlo.ipynb) |
 | 30 | [Building a lower-risk portfolio with a cleaned-up covariance matrix](indian-markets/30_india_min_variance_portfolio.ipynb) | Minimum variance with Ledoit-Wolf covariance | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/indian-markets/30_india_min_variance_portfolio.ipynb) |
 
+### India tax
+
+GST input credit, TDS, advance tax and deferred tax. Worked examples, not tax advice.
+
+| # | Lab | Method | Run |
+|---|---|---|---|
+| 41 | [GST input credit: matching the purchase register to GSTR-2B](tax-india/41_gst_itc_2b_matching.ipynb) | Cleaned invoice numbers, then a date and value fallback | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/tax-india/41_gst_itc_2b_matching.ipynb) |
+| 42 | [TDS on contractor bills: one bill at a time against a running total](tax-india/42_tds_contractor_threshold.ipynb) | Running totals per PAN | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/tax-india/42_tds_contractor_threshold.ipynb) |
+| 43 | [Advance tax: what a low forecast costs in interest](tax-india/43_advance_tax_forecast_error.ipynb) | Instalment rule and Monte Carlo | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/tax-india/43_advance_tax_forecast_error.ipynb) |
+| 44 | [Deferred tax: one machine, two depreciation schedules](tax-india/44_deferred_tax_depreciation.ipynb) | Book and tax depreciation schedules | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/tax-india/44_deferred_tax_depreciation.ipynb) |
+
+### Data engineering for finance
+
+File formats, APIs, version control and lineage on ledger data.
+
+| # | Lab | Method | Run |
+|---|---|---|---|
+| 45 | [A 3 million line ledger: CSV against Parquet, pandas against DuckDB](data-engineering/45_ledger_csv_parquet_duckdb.ipynb) | Parquet and DuckDB against pandas on CSV | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/data-engineering/45_ledger_csv_parquet_duckdb.ipynb) |
+| 46 | [Reading invoices from an API while the ledger keeps moving](data-engineering/46_api_paging_offset_vs_keyset.ipynb) | Offset against keyset paging on a local API | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/data-engineering/46_api_paging_offset_vs_keyset.ipynb) |
+| 47 | [Which change broke the revenue total? git bisect on a mapping file](data-engineering/47_git_bisect_mapping_file.ipynb) | git bisect with a check script | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/data-engineering/47_git_bisect_mapping_file.ipynb) |
+| 48 | [Group P&L: tracing one number back to its ledger lines](data-engineering/48_consolidation_lineage.ipynb) | Line id kept through mapping, translation and elimination | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnafitech/financeaidata/blob/main/data-engineering/48_consolidation_lineage.ipynb) |
+
 ## Topics covered
 
-Workday Adaptive Planning, Workday Financials, Workday HCM to Adaptive personnel loads, OneStream intercompany, Oracle EPM Cloud, FP&A forecasting, budget vs actual variance, workforce planning, to-be-hired (TBH) slippage, cash collections forecasting, ARR and renewals, capex, chart of accounts mapping for ERP migration, anomaly detection, duplicate invoice detection, Random Forest, Isolation Forest, K-Means, decision trees, Monte Carlo simulation, Nifty, portfolio VaR, SIP.
+Workday Adaptive Planning, Workday Financials, Workday HCM to Adaptive personnel loads, OneStream intercompany, Oracle EPM Cloud, FP&A forecasting, budget vs actual variance, workforce planning, to-be-hired (TBH) slippage, cash collections forecasting, ARR and renewals, capex, chart of accounts mapping for ERP migration, anomaly detection, duplicate invoice detection, Random Forest, Isolation Forest, K-Means, decision trees, Monte Carlo simulation, Nifty, portfolio VaR, SIP, GST input credit and GSTR-2B matching, TDS on contractor bills, advance tax, deferred tax, Parquet, DuckDB, API paging, git bisect, data lineage in consolidation.
 
 ## Notes
 
 - All data is synthetic. It is not real client data or real company data.
 - The Indian market notebooks are for learning only. They are not investment advice or stock tips. I am not registered with SEBI.
+- The India tax notebooks are worked examples for learning. They are not tax advice. Check the current rule before you rely on one.
 - Vendor product names belong to their owners. This repo is not affiliated with Workday, OneStream or Oracle.
 
 If a lab helps you, a star on the repo helps others find it.
